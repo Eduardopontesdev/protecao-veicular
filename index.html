@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoProteção - Seguro Veicular</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="container">
+            <div class="logo">
+                <i class="fas fa-shield-alt"></i>
+                <span>AutoProteção</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#beneficios">Benefícios</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Proteção Completa para Seu Veículo</h1>
+                <p>Cobertura total, preço justo e atendimento 24h. Cuide do seu carro com quem entende do assunto.</p>
+                <a href="#contato" class="btn">Solicitar Cotação</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços -->
+    <section id="servicos" class="servicos">
+        <div class="container">
+            <h2>Nossos Serviços</h2>
+            <div class="servicos-grid">
+                <div class="servico-card">
+                    <i class="fas fa-car-crash"></i>
+                    <h3>Colisão</h3>
+                    <p>Cobertura para danos por acidentes e colisões.</p>
+                </div>
+                <div class="servico-card">
+                    <i class="fas fa-user-shield"></i>
+                    <h3>Roubo/Furto</h3>
+                    <p>Proteção total contra roubo e furto do veículo.</p>
+                </div>
+                <div class="servico-card">
+                    <i class="fas fa-tools"></i>
+                    <h3>Assistência 24h</h3>
+                    <p>Guincho, chaveiro e pane seca a qualquer hora.</p>
+                </div>
+                <div class="servico-card">
+                    <i class="fas fa-umbrella"></i>
+                    <h3>Fenômenos Naturais</h3>
+                    <p>Proteção contra enchentes, granizo e tempestades.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefícios -->
+    <section id="beneficios" class="beneficios">
+        <div class="container">
+            <h2>Por que Escolher a AutoProteção?</h2>
+            <div class="beneficios-lista">
+                <div class="beneficio-item">
+                    <i class="fas fa-check-circle"></i>
+                    <div>
+                        <h3>Economia Garantida</h3>
+                        <p>Até 30% mais barato que o seguro tradicional.</p>
+                    </div>
+                </div>
+                <div class="beneficio-item">
+                    <i class="fas fa-check-circle"></i>
+                    <div>
+                        <h3>Processo Ágil</h3>
+                        <p>Proposta em 5 minutos e aprovação em 24h.</p>
+                    </div>
+                </div>
+                <div class="beneficio-item">
+                    <i class="fas fa-check-circle"></i>
+                    <div>
+                        <h3>Sem Burocracia</h3>
+                        <p>Documentação mínima e sem letras miúdas.</p>
+                    </div>
+                </div>
+                <div class="beneficio-item">
+                    <i class="fas fa-check-circle"></i>
+                    <div>
+                        <h3>Atendimento Humanizado</h3>
+                        <p>Especialistas prontos para te ajudar sempre.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="contato">
+        <div class="container">
+            <h2>Solicite sua Cotação</h2>
+            <form class="contato-form" id="cotacaoForm">
+                <div class="form-group">
+                    <input type="text" id="nome" placeholder="Seu nome" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" id="telefone" placeholder="Seu telefone" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" placeholder="Seu e-mail" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="veiculo" placeholder="Modelo do veículo" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="mensagem" placeholder="Mensagem (opcional)" rows="4"></textarea>
+                </div>
+                <button type="submit" class="btn">Enviar para WhatsApp</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <div class="logo">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>AutoProteção</span>
+                    </div>
+                    <p>Proteção veicular simples, transparente e acessível.</p>
+                </div>
+                <div class="footer-contato">
+                    <h3>Contato</h3>
+                    <p><i class="fas fa-phone"></i> (88) 98120-7505</p>
+                    <p><i class="fas fa-envelope"></i> contato@autoprotecao.com</p>
+                </div>
+            </div>
+            <div class="footer-copy">
+                <p>&copy; 2025 AutoProteção. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão WhatsApp -->
+    <a href="https://wa.me/'5588981207505?text=Olá! Gostaria de saber mais sobre a proteção veicular." class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
